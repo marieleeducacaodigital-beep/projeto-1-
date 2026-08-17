@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal AgroSustentável - Informação e Futuro</title>
+    <style>
+        /* Configurações Gerais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f7f9f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: #1b5e20;
+            color: white;
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 5px solid #81c784;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.8rem;
+            letter-spacing: 1px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin: 10px 0 0 0;
+        }
+
+        /* Layout em duas colunas (Conteúdo e Lateral) */
+        .container {
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 0 20px;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 30px;
+        }
+
+        @media (max-width: 800px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Artigos e Blocos Informativos */
+        .artigo {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        .artigo h2 {
+            color: #2e7d32;
+            margin-top: 0;
+        }
+
+        .artigo p {
+            color: #555;
+            text-align: justify;
+        }
+
+        /* Barra de Interação (Botões) */
+        .botoes-interacao {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .btn {
+            background-color: #f1f8e9;
+            border: 1px solid #c5e1a5;
+            color: #33691e;
+            padding: 8px 16px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-weight: bold;
+            font-size: 0.85rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn:hover {
+            background-color: #4caf50;
+            color: white;
+            border-color: #4caf50;
+        }
+
+        /* Coluna Lateral */
+        aside {
+            background-color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+            height: fit-content;
+        }
+
+        aside h3 {
+            color: #1b5e20;
+            margin-top: 0;
+            border-bottom: 2px solid #a5d6a7;
+            padding-bottom: 5px;
+        }
+
+        /* Área de Comentários Simulada */
+        .box-comentario {
+            background-color: #fafafa;
+            border: 1px solid #e0e0e0;
+            border-radius: 5px;
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        .box-comentario strong {
+            color: #2e7d32;
+            font-size: 0.9rem;
+        }
+
+        .box-comentario p {
+            margin: 5px 0 0 0;
+            font-size: 0.85rem;
+            color: #666;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 25px;
+            background-color: #212121;
+            color: white;
+            font-size: 0.9rem;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Portal AgroSustentável</h1>
+        <p>Informativo sobre práticas, tecnologias e o futuro da agricultura consciente</p>
+    </header>
+
+    <div class="container">
+        
+        <main>
+            <div class="artigo">
+                <h2>O que é o Agronegócio Sustentável?</h2>
+                <p>A sustentabilidade no agro é o equilíbrio entre produzir alimentos em larga escala para abastecer a população e preservar os recursos naturais. Isso envolve cuidar da saúde do solo, economizar água e garantir que as futuras gerações também consigam cultivar a terra de forma produtiva.</p>
+                
+                <div class="botoes-interacao">
+                    <button class="btn" onclick="alert('Você curtiu este artigo!')">❤️ Curtir</button>
+                    <button class="btn" onclick="alert('Seção de comentários aberta!')">💬 Comentar</button>
+                    <button class="btn" onclick="alert('Link copiado para a área de transferência!')">🔗 Compartilhar</button>
+                </div>
+            </div>
+
+            <div class="artigo">
+                <h2>Tecnologias que Protegem o Meio Ambiente</h2>
+                <p>Hoje, o campo utiliza comandos tecnológicos avançados para evitar desperdícios. Drones sobrevoam as plantações para mapear pragas exatas, permitindo que os produtores usem defensivos agrícolas apenas onde é necessário. Sensores no solo também medem a umidade, ativando a irrigação na quantidade perfeita, gerando grande economia de água.</p>
+                
+                <div class="botoes-interacao">
+                    <button class="btn" onclick="alert('Você curtiu este artigo!')">❤️ Curtir</button>
+                    <button class="btn" onclick="alert('Seção de comentários aberta!')">💬 Comentar</button>
+                    <button class="btn" onclick="alert('Link copiado para a área de transferência!')">🔗 Compartilhar</button>
+                </div>
+            </div>
+
+            <div class="artigo">
+                <h2>Técnicas Indispensáveis: Plantio Direto e Rotação</h2>
+                <p>O Plantio Direto consiste em semear a terra sem arar o solo, mantendo a palha da colheita anterior. Isso protege a terra contra a chuva e o sol forte. Junto a isso, a Rotação de Culturas (alternar o plantio de soja com milho ou feijão, por exemplo) quebra o ciclo de pragas e repõe os nutrientes naturais da terra de forma orgânica.</p>
+                
+                <div class="botoes-interacao">
+                    <button class="btn" onclick="alert('Você curtiu este artigo!')">❤️ Curtir</button>
+                    <button class="btn" onclick="alert('Seção de comentários aberta!')">💬 Comentar</button>
+                    <button class="btn" onclick="alert('Link copiado para a área de transferência!')">🔗 Compartilhar</button>
+                </div>
+            </div>
+        </main>
+
+        <aside>
+            <h3>Comentários Recentes</h3>
+            
+            <div class="box-comentario">
+                <strong>@marcos_agro</strong>
+                <p>Excelente artigo! O uso de drones realmente mudou a nossa rotina aqui na fazenda da família.</p>
+            </div>
+
+            <div class="box-comentario">
+                <strong>@prof_silvia</strong>
+                <p>Parabéns pela pesquisa! Muito bom ver a tecnologia sendo aplicada para salvar recursos naturais.</p>
+            </div>
+
+            <div class="box-comentario">
+                <strong>@luana_bio</strong>
+                <p>A rotação de culturas é o melhor caminho para não desgastar o solo. Conteúdo nota 10!</p>
+            </div>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 - Projeto Escolar Informativo sobre o Agro Sustentável.</p>
+    </footer>
+
+</body>
+</html>
